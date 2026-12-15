@@ -20,6 +20,12 @@
 
 ![AliceLabs Core desktop editor](docs/assets/core-desktop.png)
 
+## Try the workspace before connecting a model
+
+[Open the Web IDE](https://alicelabs-core.pages.dev), search the public catalog for a model and filter it by provider or capability. Then open a public GitHub repository in **read-only** mode, or use a disposable local folder in Chrome or Edge to try editing and saving a text file. Neither of those workflows needs a model API key; running an AI request is a separate step that needs an authorized connection.
+
+Core is a preview. The web version does not have unrestricted filesystem or terminal access. If the catalog-plus-editor workflow is useful, star this repository to follow the preview, or [report the exact step where it failed](https://github.com/eddyflores100-lang/alicelabs-core/issues).
+
 ## Why Core?
 
 AI development tools tend to bundle a coding agent, a particular model provider, and a specific runtime. **AliceLabs Core is exploring a different approach:** one workspace where model discovery is separate from model access, editing is local-first, and actions requiring access to the user's computer require explicit approval.
